@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Secrets of Sovereignty — Assata Na'illah</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:#9B3D12;display:flex;flex-direction:column;align-items:center;padding:48px 20px 80px;font-family:'Bodoni MT','Bodoni 72','Didot','Playfair Display',Georgia,serif}
+nav{display:flex;flex-wrap:wrap;justify-content:center;width:100%;max-width:600px;margin-bottom:48px;border-bottom:1px solid rgba(245,236,215,0.2)}
+nav button{background:none;border:none;cursor:pointer;font-family:'Bodoni MT',Georgia,serif;font-size:9px;letter-spacing:4px;text-transform:uppercase;padding:12px 20px;color:rgba(245,236,215,0.3);border-bottom:1px solid transparent;transition:all 0.2s ease}
+nav button.active{color:#F5ECD7;border-bottom:1px solid #F5ECD7}
+.page{width:100%;max-width:600px;background:#F5ECD7;padding:72px 64px;box-shadow:0 40px 100px rgba(0,0,0,0.5);display:none}
+.page.active{display:block}
+.body-text{color:#2a1f1a;font-size:15.5px;line-height:1.95;font-family:Palatino,'Palatino Linotype',Georgia,serif}
+.body-text p{margin-bottom:24px}
+.body-text p:last-child{margin-bottom:0}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin:40px 0}
+.ornament .line{width:40px;height:1px;background:rgba(139,50,16,0.3)}
+.ornament .dot{width:4px;height:4px;border-radius:50%;background:rgba(139,50,16,0.3)}
+.ornament.light .line{background:rgba(139,50,16,0.2)}
+.ornament.light .dot{background:rgba(139,50,16,0.2)}
+.sec-label{color:#8B3210;font-size:9px;letter-spacing:5px;text-transform:uppercase;font-family:Palatino,Georgia,serif;display:block;margin-bottom:16px}
+.chapter-header{text-align:center;margin-bottom:48px}
+.chapter-header h1{color:#2a1f1a;font-size:28px;font-weight:normal;font-style:italic;line-height:1.2;font-family:Palatino,Georgia,serif;margin-bottom:8px}
+.fw-box{display:inline-block;border:1px solid rgba(139,50,16,0.25);padding:16px 28px;margin-top:8px;background:rgba(139,50,16,0.04);text-align:center}
+.fw-box p{color:rgba(42,31,26,0.7);font-size:13px;font-family:Palatino,Georgia,serif;font-style:italic;margin-bottom:4px}
+.fw-box p:last-child{margin-bottom:0}
+.inner-box{padding:36px 32px;background:rgba(139,50,16,0.04);border:1px solid rgba(139,50,16,0.12);margin-top:48px}
+.inner-box .box-label{color:#8B3210;font-size:9px;letter-spacing:4px;text-transform:uppercase;font-family:Palatino,Georgia,serif;margin-bottom:20px;display:block}
+.inner-box p{font-size:14px;line-height:1.9;color:rgba(42,31,26,0.85);font-family:Palatino,Georgia,serif;margin-bottom:16px}
+.realm{font-weight:bold;font-size:14px;font-family:Palatino,Georgia,serif;color:#2a1f1a;margin:24px 0 10px;display:block}
+.realm:first-of-type{margin-top:0}
+.q{font-size:14px;color:rgba(42,31,26,0.75);font-family:Palatino,Georgia,serif;line-height:1.7;margin-bottom:8px;display:block}
+.divider{width:100%;height:1px;background:rgba(139,50,16,0.15);margin:24px 0 16px}
+.integ{font-style:italic;font-size:14px;color:rgba(42,31,26,0.6);font-family:Palatino,Georgia,serif;display:block}
+.sf-part{color:#8B3210;font-size:9px;letter-spacing:4px;text-transform:uppercase;font-family:Palatino,Georgia,serif;display:block;margin:8px 0 16px}
+.step-h{font-weight:bold;font-size:14px;font-family:Palatino,Georgia,serif;color:#2a1f1a;margin-bottom:8px;display:block}
+.sf-div{width:100%;height:1px;background:rgba(139,50,16,0.15);margin:32px 0}
+.write-line{width:100%;height:1px;background:rgba(139,50,16,0.2);margin-bottom:8px}
+.write-label{font-style:italic;font-size:13px;color:rgba(42,31,26,0.45);font-family:Palatino,Georgia,serif;display:block}
+.bullet{display:flex;gap:10px;align-items:flex-start;margin-bottom:6px;font-size:13px;color:rgba(42,31,26,0.75);font-family:Palatino,Georgia,serif;line-height:1.7}
+.bdot{width:4px;height:4px;border-radius:50%;background:#8B3210;margin-top:8px;flex-shrink:0}
+.res-intro{text-align:center;margin-bottom:40px}
+.res-intro .tagline{font-style:italic;font-size:16px;color:#2a1f1a;font-family:Palatino,Georgia,serif;margin-bottom:12px;display:block}
+.res-intro .sub{color:rgba(42,31,26,0.65);font-size:14px;line-height:1.9;font-family:Palatino,Georgia,serif;display:block}
+.rcard{margin-bottom:24px;padding:28px 24px;background:rgba(139,50,16,0.04);border:1px solid rgba(139,50,16,0.12)}
+.rcard .rl{color:#8B3210;font-size:9px;letter-spacing:3px;text-transform:uppercase;font-family:Palatino,Georgia,serif;margin-bottom:8px;display:block}
+.rcard p{color:rgba(42,31,26,0.65);font-size:13px;line-height:1.7;font-family:Palatino,Georgia,serif;margin-bottom:16px}
+.rcard a,.bl a{color:#8B3210;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-family:Palatino,Georgia,serif;text-decoration:none;border-bottom:1px solid rgba(139,50,16,0.3);padding-bottom:2px}
+.btm-banner{margin-top:16px;border:1px solid rgba(139,50,16,0.2);overflow:hidden}
+.bt{background:rgba(139,50,16,0.07);padding:36px 32px;border-bottom:1px solid rgba(139,50,16,0.15)}
+.bb{background:rgba(139,50,16,0.04);padding:36px 32px}
+.bt p,.bb p{color:rgba(42,31,26,0.85);font-size:14px;line-height:1.9;font-family:Palatino,Georgia,serif;margin-bottom:14px}
+.bt a,.bb a{color:#8B3210;font-size:10px;letter-spacing:3px;text-transform:uppercase;font-family:Palatino,Georgia,serif;text-decoration:none;border-bottom:1px solid rgba(139,50,16,0.35);padding-bottom:2px}
+.footer{text-align:center;color:rgba(42,31,26,0.4);font-size:11px;letter-spacing:2px;font-family:Palatino,Georgia,serif;font-style:italic;margin-top:8px}
+@media(max-width:600px){.page{padding:48px 28px}body{padding:32px 12px 60px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <button class="active" onclick="show('foreword',this)">Foreword</button>
+  <button onclick="show('chapter1',this)">Chapter 1</button>
+  <button onclick="show('resources',this)">Resources</button>
+</nav>
+
+<!-- FOREWORD -->
+<div id="foreword" class="page active">
+  <div style="text-align:center;margin-bottom:56px">
+    <div class="ornament"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+    <span class="sec-label" style="margin-bottom:0">Foreword</span>
+  </div>
+  <div class="body-text">
+    <p>I'm channeling this transmission because I need it.</p>
+    <p>The visionaries who are destined to create art, infrastructure, and systems that heal the planet and the collective need it. The world is depending on us embodying our sovereignty and using it for good. Because people who have destructive and deplorable intentions for humanity have been using their free will and sovereign power to convince us to relinquish ours, so that they can harvest it and use it to cause mass suffering and disharmony.</p>
+    <p>These people are not more powerful than us. Not by numbers, divine favor, physical strength, or anything else for that matter. The only advantage they have is that they have been using their free will and their ability to manipulate reality to create the reality they wanted, which has included convincing us that we lack autonomy, sovereignty, and true freedom.</p>
+    <p>When a belief becomes programmed in the mind, it eventually becomes a felt state of being. A mental conditioning. An embodiment and behavioral pattern. It becomes identity. Then collective identity. Then it gets passed down through generations until people adopt the belief that that's just the way the world is. That is how people get away with creating a collective paradigm of submission.</p>
+    <p>But being evil does not make one more powerful. These people simply had a desire that was paired with embodied sovereignty and audacity.</p>
+    <p style="font-style:italic;font-size:16px">And here is what we have: direct access to Source.</p>
+    <p>We are all one unified field. We are all one consciousness experiencing itself. And in its purest form, which we all have access to, that consciousness is love. It is unity. It is peace. It is sovereignty. Everything we have attributed to God does not exist outside of us. We are emanations of The Divine. The fact that we have collectively forgotten that is not a curse. It is simply a gateway into remembering.</p>
+    <p>Forgetting and remembering is an essential part of the human experience. It's constantly happening on the individual level. We discover something we know to be true, and then we forget, and then we remember, and then we forget again, and then we remember again. And every time we return to that remembrance, it strengthens our embodiment. Every cycle of forgetting and remembering makes the knowing more potent and embodied. It provides us with lessons to understand the nature of consciousness on deeper levels. If we understand what makes us forget the power of our sovereignty and how to return to remembrance, it becomes faster, more natural. It becomes our baseline.</p>
+    <p>When we do that as a collective, when we remember our power together, we become infinitely more powerful than any oppressive system. Because we have <strong>sovereignty entrained with freedom</strong>. Audacity entrained with aligned action. And something that no oppressor or oppressive system can ever manufacture, which is coherence.</p>
+    <p>For a system to be truly coherent it must be aligned in spirit, soul, earth, and empire. All four realms of existence. And if we are aligned with Source, if we are embodying states that are divine: states of unity, love and care for one another and respect for all of humanity, if we are empowering ourselves and each other and operating as empowered families and communities, then we are in a state of true coherence. Because we are aligned with the way that creation naturally emanates. We are aligned with the truth of the unified field.</p>
+    <p>Oppressive systems rely on our fragmentation. That is the entire strategy. But fragmentation is not truth. Unity is truth. Source is truth. Love is truth. And everything created from a state of truth, especially when paired with the right tools, is naturally coherent. Our embodiment becomes coherent. Our strategies become coherent. Our execution becomes coherent. Our actions reinforce one another and create something strong, sustainable, and genuinely powerful because it serves all of life.</p>
+    <p>This book applies sovereignty, which I believe is the most powerful state we can embody as a collective right now, to the Frequency Formula, my most powerful framework for reality creation. Together they become a complete transmission for visionaries who are ready to stop waiting for permission, stop giving their power away, and start building the world that is possible when we remember who we are.</p>
+    <p>In <em>Secrets of Sovereignty</em>, we explore how to effortlessly and completely detach from the paradigm of subservience to a corrupt system. How to stop giving your power away. How to stop suppressing the guidance of your spirit in order to obey a system that was created for your detriment.</p>
+    <p>I teach you how to embody sovereignty so deeply that reality obeys your command. How to truly honor your vision and step into your calling in a way that shifts your identity so completely that no resistance, whether external or internalized, could ever stop you from living in your purpose, claiming your desires, and making the impact you were destined to make in this world.</p>
+    <p>Sovereignty is an essential part of our lives as visionaries. When we are embodied in it and rooted in love, it allows us to use our divine gifts to serve at the highest capacity. It creates a potent ripple effect where what we create pours back into us and we receive abundant prosperity. A paradigm of powerful, sovereign, heart-centered people is essential to healing the world.</p>
+    <p>I created this book for you and for me. Because together, we are becoming the change that we decide to see.</p>
+  </div>
+  <div class="ornament light"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+</div>
+
+<!-- CHAPTER 1 -->
+<div id="chapter1" class="page">
+  <div class="chapter-header">
+    <p style="color:#8B3210;font-size:9px;letter-spacing:5px;text-transform:uppercase;margin:0 0 16px;font-family:Palatino,Georgia,serif">Chapter One</p>
+    <h1>The Spiritual Science<br>of Sovereignty</h1>
+    <div class="ornament"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+    <div class="fw-box">
+      <p style="color:#8B3210;font-size:9px;letter-spacing:3px;text-transform:uppercase;margin:0 0 10px;font-style:normal">The Spirit Realm &middot; Expansion</p>
+      <p>Frequency &#8596; Vibration</p>
+      <p>Being &#8596; Experiencing</p>
+    </div>
+  </div>
+  <div class="body-text">
+    <p>Sovereignty is the state of being solely governed by the God within. Each of us is an emanation of the same divine essence, the unified field — the source from which everything emerges. God, expressed as pure consciousness, has two essential aspects that are completely entrained. These are the components that create consciousness itself.</p>
+    <p style="font-style:italic;font-size:16px;text-align:center;color:#8B3210">Awareness &#8596; Energy = Consciousness</p>
+    <p>The quality of your awareness and energy creates the quality of your consciousness. This applies to any state of being and every area of your life.</p>
+    <p>Your Awareness is the bank. Your Energy is the river. When your Awareness is in the governing position, your Energy moves with powerful force and precision in the direction of your vision.</p>
+    <p>This is the original architecture of our consciousness. This is why extractive systems and societies have been designed to constantly hijack our awareness so that they can direct our energy in a direction that only benefits them, while draining our life force.</p>
+    <p>Babies are born with the natural architecture of consciousness embodied. They don't check outside themselves before they want something. They don't pause at the threshold of desire to see if an external source approves. They do not shrink their expression because someone in the room might be uncomfortable with the fullness of it. Their Awareness is fully in the governing position. Their Energy moves in complete response to their own inner knowing. They are, without any practice or intention, entirely sovereign.</p>
+    <p>Then at some point in adolescence something shifts. All of a sudden your wanting has consequences. Your fullness makes people uncomfortable. Your inner knowing leads somewhere that gets punished, dismissed, or ignored. And your nervous system, which was designed to keep you alive, begins to adapt.</p>
+    <p>It learns: before your Energy moves, check outside first.</p>
+    <p>This is how the external governor gets installed. And then it gets reinforced through repetition. Through the slow accumulation of experiences that teach the body that your own Awareness is not a safe enough source to act from alone. That you need confirmation from outside. That someone else's awareness of you matters more than your own awareness of yourself.</p>
+    <p>And so the individualized God-consciousness — the inner witness, the sovereign Awareness that was always meant to be in the governing position — starts to go quiet. Because it learned that going quiet was safer than governing.</p>
+    <p>Something has to fill the governing position. Because Energy cannot move without a governor. So the governing position gets filled by whatever external awareness is most present and most powerful in the environment. A parent. A culture. A religion. A system. A partner.</p>
+    <p style="margin-bottom:8px">And now the entrainment running is not:</p>
+    <p style="font-style:italic;text-align:center;margin:8px 0;color:#2a1f1a">Your Awareness &#8596; Your Energy</p>
+    <p style="margin:8px 0">It is:</p>
+    <p style="font-style:italic;text-align:center;margin:8px 0 24px;color:#8B3210">External Awareness &#8596; Your Energy</p>
+    <p>Because it happened so early, so consistently, the nervous system has no clear memory of the original architecture. It does not feel like a wound. The externalizing of power does not feel like something that was done to you. It feels like reality. It feels like just how things work. Of course you need confirmation. Of course other people's awareness of you shapes how your Energy moves.</p>
+    <p>We have been societally conditioned from a young age not to trust our own awareness. Society, government, our parents, teachers — everyone's approval and opinion matters more than our own, and most of us are not taught otherwise. Because that conditioning is intentional to make us subservient. Especially those of us who grew up being naturally bold and independent, we had a lot of shame and fear projected on us, which is why we do little subtle things subconsciously to give our sovereignty away, or collapse when we start embodying our power more than we feel comfortable with.</p>
+    <p>When you are embodied in sovereignty, your awareness is primarily directed inward — into God, the infinite field and creator of possibilities. You're focused on how you can be fulfilled, fulfil your assignment, follow your inner voice and wisdom that leads and guides you. You're constantly developing your consciousness so that you can flow. What you direct your awareness to, energizes. They are so deeply entrained. Awareness and energy are inseparable. Scattered awareness equals scattered energy, and your energy is your life force. It is your creative power. When you're constantly giving your awareness away and allowing your perception to be shaped by external sources, you give your power away.</p>
+    <p style="font-style:italic">Self trust is essential for sovereignty because it determines whether you treat your own inner knowing as a valid source of truth.</p>
+    <div class="ornament"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+    <p>If you reflect on your experiences, you'll likely find that when it comes to expansion and making powerful decisions, you have a pattern that's shown up throughout your life.</p>
+    <p>I invite you to reflect on your past experiences when you were at a major threshold moment. How did you move through it?</p>
+    <p>The specific pattern it creates looks like this: you expand — you get a vision, a knowing, a genuine surge of your own Awareness moving your Energy forward. And then the contraction comes. Because contraction is just a natural part of expansion.</p>
+    <p>The intention of the work you'll do throughout this book is that you'll transmute these patterns, clearing the blocks throughout each realm and returning to your original architecture. And your pattern will look something like this: expand — resistance shows up, you do the embodiment work to ground and regulate your nervous system and quickly prepare for this expansion, you strategize a way for you to make a quantum leap in this new desire, you execute with ease, starting with something simple that gives you proof of concept and reinforces your evolved state of consciousness, embodiment, and mindset, and each of your actions compound and build momentum that shifts your reality with ease. You're able to repeat this pattern even more effortlessly with every new desire that arrives.</p>
+    <div class="ornament"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+    <p>Now that you have clarity on exactly the relationship you've had to self trust, you can begin to alchemize it. You don't need to do endless inner work in order to shift into a more sovereign embodiment, and it doesn't need to take years or even months. You just need to close the gap between expansion and execution.</p>
+    <p>The most foundational step — the primary exercise of this chapter — is where you make direct contact with the Source that created you and channel your unique divine essence, your spiritual identity. This exercise helps you get crystal clear about who you are at your core and what you value. These words carry a frequency and vibration. You can tap into this frequency and be and experience your most authentic self instantaneously, whenever you need to ground into your authority.</p>
+    <p style="margin-bottom:0">It's hard to trust when you don't know exactly what you're trusting. When Source and Self feel like such expansive, abstract concepts, having a sentence that carries a familiar frequency can help you discern when things are aligned and more easily shift your embodiment into that frequency.</p>
+  </div>
+
+  <!-- SELF TRUST AUDIT -->
+  <div class="inner-box">
+    <span class="box-label">Inner Work — The Self Trust Audit</span>
+    <span class="realm" style="margin-top:0">Spirit — Trusting Your Perception</span>
+    <span class="q">When a knowing arrives — a feeling, an intuition, a download — do you act on it or do you immediately seek confirmation from someone outside yourself?</span>
+    <span class="q">Can you think of a time you knew something clearly and overrode it? What happened?</span>
+    <span class="q">Do you believe your inner guidance is a reliable source of truth? Or does it need to be validated before you'll trust it?</span>
+    <span class="q">When God speaks to you — through feeling, knowing or signs — do you receive it fully or do you find reasons to dismiss it?</span>
+    <span class="realm">Soul — Trusting Your Judgment</span>
+    <span class="q">When you have a vision or an idea, how long before "but who am I to" enters?</span>
+    <span class="q">Have you ever known exactly what you needed to do and talked yourself out of it? What story did you tell yourself?</span>
+    <span class="q">Do you believe your perspective is worth sharing before it's perfectly formed?</span>
+    <span class="realm">Earth — Trusting Your Word</span>
+    <span class="q">Do you keep promises to yourself with the same reliability you keep them to others?</span>
+    <span class="q">How often do you honor the things you tell yourself you want to do?</span>
+    <span class="q">How would your life change if you become someone whose inner word is unbreakable?</span>
+    <span class="realm">Empire — Trusting Your Actions</span>
+    <span class="q">Do you release your work with ease or do you withhold it until it feels worthy enough?</span>
+    <span class="q">Is there gold sitting in your notebooks, your drafts, your folders — that the world has never seen?</span>
+    <span class="q">Do you trust that your presence alone — not your perfection — creates impact?</span>
+    <div class="divider"></div>
+    <span class="integ">Across all four realms — where is your self trust strongest? Where is it most fractured? What is one small action in each realm that would begin to rebuild it?</span>
+  </div>
+
+  <!-- SIGNATURE FREQUENCY -->
+  <div class="inner-box">
+    <span class="box-label">Exercise — Your Signature Frequency</span>
+    <p>Your Signature Frequency is a single sentence that encapsulates your divine essence in its purest form. You'll want to choose descriptive words that embody your frequency, and when put together they should form a sentence that really feels like you at your core. It might include words like peaceful, powerful, harmony. This is your core spiritual essence — it's not a mental exercise, so don't concern yourself with whether or not you feel fully embodied in this yet. Because you will.</p>
+    <p>Though I would love to give you an example, I'm hesitant to share mine in this book because I don't want anyone to think that it needs to follow a specific format. However, if you get stuck or have any questions about this part, send me a message — I'd be happy to answer. I added ways to contact me in the resources tab because I want to make sure that you are gaining the most value from this book. This exercise is very foundational and potent. Don't skip it.</p>
+    <span class="sf-part">Part I — Awareness</span>
+    <span class="step-h">Step 1.</span>
+    <p>Get centered and grounded, ideally in a meditative state and set your intention to channel your SF. Take some deep breaths and begin to visualize. Pay attention to your most authentic, highest version of yourself, pay attention to the sensory experience and feelings that arrive, expand the feeling until you feel blissfully in the frequency.</p>
+    <span class="step-h">Step 2. Explore your essence through writing.</span>
+    <p>This is a conversation between you and the Divine — a channeling of your true essence.</p>
+    <p>Before you begin, take a moment to pray, meditate, or do whatever helps you connect with the Divine. Ask for guidance. Ask to see yourself clearly. Ask for the words to come through you.</p>
+    <p>Then open your journal and write by hand. Let it flow. Don't edit, don't try to make it sound good. Just let it pour out.</p>
+    <span class="step-h">Step 3. Defining Your Signature Frequency.</span>
+    <p>This is where you distill everything you've written into one powerful sentence — a statement that captures the essence of your frequency and becomes your anchor.</p>
+    <p>Go back through what you wrote and notice the words and phrases that carry the most resonant energy. Circle them, highlight them, feel into them.</p>
+    <p>Then channel a sentence that encapsulates your signature frequency.</p>
+    <p style="font-size:13px;font-style:italic;color:rgba(42,31,26,0.65)">Your signature frequency statement should:</p>
+    <div class="bullet"><div class="bdot"></div><span>Be written in your exact words, in language that feels natural</span></div>
+    <div class="bullet"><div class="bdot"></div><span>Capture the feeling of your frequency, not just concepts</span></div>
+    <div class="bullet"><div class="bdot"></div><span>Be simple enough to remember and return to</span></div>
+    <div class="bullet"><div class="bdot"></div><span>Create a deep sense of resonance — a full body yes when you read it</span></div>
+    <p style="margin-top:20px">This sentence holds great depth. Each word carries meaning that you will continue to decode and explore over time. Your signature frequency might evolve, but it should always feel like you.</p>
+    <div class="sf-div"></div>
+    <span class="sf-part">Part II — Energy</span>
+    <span class="step-h">Tap Into The Felt Vibrational Experience</span>
+    <p>Now we take it from the page into the body.</p>
+    <p>Sit with your sentence. Say the first word in your inner world and feel into it. Feel what it evokes in your body, even if it's subtle.</p>
+    <p>When you feel ready, add the next word. Allow them to compound and experience the vibration they create together. Word by word, allow your sentence.</p>
+    <p>When you arrive at the final word and hold the whole sentence in your inner world, notice what happens in your body. The warmth. The expansion. The quiet, certain knowing. That state of being and felt experience is your sovereign baseline. Your most authentic self when nothing is in the way.</p>
+    <p>Train yourself to invoke this feeling state. Return to it as often as possible. Think your Signature Frequency. Let the feeling rise and the being settle. Over time, the gap between scattered and sovereign will close, until you can return to this state in a single breath.</p>
+    <p style="font-style:italic">That is the entrainment of sovereignty.</p>
+    <div class="write-line"></div>
+    <span class="write-label">My Signature Frequency is:</span>
+  </div>
+</div>
+
+<!-- RESOURCES -->
+<div id="resources" class="page">
+  <div style="text-align:center;margin-bottom:48px">
+    <div class="ornament"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+    <span class="sec-label" style="margin-bottom:0">Resources</span>
+  </div>
+  <div class="res-intro">
+    <span class="tagline">You don't have to do this work alone.</span>
+    <span class="sub">Everything below is an invitation to go deeper into community, direct support and into the next level of your sovereign embodiment.</span>
+  </div>
+  <div class="rcard">
+    <span class="rl">Ask Assata a Question</span>
+    <p>Have a question about an exercise in this book? Join the school community — including the free tier — and send me a DM with your question.</p>
+    <a href="https://www.skool.com/the-divine-architect-academy-2738/about" target="_blank" rel="noopener noreferrer">Join the Community &rarr;</a>
+  </div>
+  <div class="rcard">
+    <span class="rl">Join the Divine Architect Academy</span>
+    <p>The community for visionaries who are ready to architect their sovereign empire.</p>
+    <a href="https://www.skool.com/the-divine-architect-academy-2738/about" target="_blank" rel="noopener noreferrer">Join the Academy &rarr;</a>
+  </div>
+  <div class="rcard">
+    <span class="rl">Book a 1:1 Session</span>
+    <p>Work with Assata directly to architect your vision and sovereign systems.</p>
+    <a href="https://assatanaillah.github.io/Vision-Architecture/?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer">Book a Session &rarr;</a>
+  </div>
+  <div class="rcard">
+    <span class="rl">The Frequency Formula</span>
+    <p>The foundational cosmological framework that underpins everything in this book.</p>
+    <a href="https://www.notion.so/assatanaillah/The-Frequency-Formula-310488d0e9888128b07ec1cc681bf857?source=copy_link" target="_blank" rel="noopener noreferrer">Access the Framework &rarr;</a>
+  </div>
+  <div class="rcard">
+    <span class="rl">Join The Peace Portal</span>
+    <p>If you'd like to be a part of the global paradigm shift into a liberated and peaceful new earth.</p>
+    <a href="https://discord.gg/QxBAQQJ7Q" target="_blank" rel="noopener noreferrer">Join the Peace Portal &rarr;</a>
+  </div>
+  <div class="btm-banner">
+    <div class="bt">
+      <span class="sec-label">Be Part of the Story</span>
+      <p><em>Secrets of Sovereignty</em> is being released one chapter at a time. As the digital edition grows, so does the vision for the expanded physical copy.</p>
+      <p>The people who journey through this book early — who do the inner work, embody the transmissions, and alchemize their own sovereignty in real time — are the stories I want to document. Your transformation becomes part of the published book and your breakthroughs become proof of what's possible.</p>
+      <p>If you're ready to be a case study and testimony in the physical edition, join us inside the Divine Architect Academy. We'll work together in a group container — alchemizing pain into prosperity, embodying sovereignty, taking bold aligned action, materializing our desired realities, and creating powerful collective impact.</p>
+      <a href="https://www.skool.com/the-divine-architect-academy-2738/about" target="_blank" rel="noopener noreferrer">Join the Academy &rarr;</a>
+    </div>
+    <div class="bb">
+      <span class="sec-label">Join The Peace Portal</span>
+      <p>If you'd like to be a part of the global paradigm shift into a liberated and peaceful new earth.</p>
+      <a href="https://discord.gg/QxBAQQJ7Q" target="_blank" rel="noopener noreferrer">Join the Peace Portal &rarr;</a>
+    </div>
+  </div>
+  <div class="ornament light"><div class="line"></div><div class="dot"></div><div class="line"></div></div>
+  <p class="footer">&copy; Assata Na'illah &middot; Divinity Embodied</p>
+</div>
+
+<script>
+function show(id,btn){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+</body>
+</html>
